@@ -1,5 +1,5 @@
 emailjs.init({
-  publicKey: "YOUR_PUBLIC_KEY"
+  publicKey: "u67HdepRnVf0AcPUE"
 });
 
 const form = document.getElementById("contact-form");
@@ -14,7 +14,7 @@ form.addEventListener("submit", function (e) {
 
   emailjs.sendForm(
     "service_99903a9",
-    "YOUR_TEMPLATE_ID",
+    "template_v3ht3xm",
     "#contact-form"
   )
   .then(() => {
